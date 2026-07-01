@@ -1,10 +1,36 @@
 .DS_Store
-.env
-.venv/
+
+# Python bytecode and caches
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
 .ruff_cache/
+.mypy_cache/
+.pyre/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Local secrets and credentials
+.env
+.envrc
+.pypirc
+
+# Local agent runtime data
 data/*.db
 data/linkedin_token.json
 data/drafts/*
@@ -15,3 +41,8 @@ data/logs/*
 !data/images/.gitkeep
 !data/briefs/.gitkeep
 !data/logs/.gitkeep
+
+# Editor and notebook state
+.vscode/
+.idea/
+.ipynb_checkpoints/

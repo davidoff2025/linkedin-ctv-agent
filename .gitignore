@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+data/*.db
+data/linkedin_token.json
+data/drafts/*
+data/images/*
+data/briefs/*
+data/logs/*
+!data/drafts/.gitkeep
+!data/images/.gitkeep
+!data/briefs/.gitkeep
+!data/logs/.gitkeep

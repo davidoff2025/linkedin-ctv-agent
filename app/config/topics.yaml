@@ -1,0 +1,53 @@
+topic_groups:
+  CTV_PLATFORM:
+    - CTV
+    - Connected TV
+    - Smart TV OS
+    - TV operating system
+    - homescreen
+    - TV platform
+    - OEM monetization
+    - ACR data
+    - TV data
+  FAST_AVOD:
+    - FAST
+    - free ad-supported streaming TV
+    - AVOD
+    - ad-supported streaming
+    - streaming channels
+    - channel monetization
+  ADTECH_MONETIZATION:
+    - programmatic CTV
+    - CTV advertising
+    - TV advertising
+    - ad decisioning
+    - supply path optimization
+    - measurement
+    - identity
+    - contextual targeting
+    - clean room
+    - retail media
+    - commerce media
+    - shoppable TV
+  COMPANIES:
+    - Roku
+    - Amazon Fire TV
+    - Amazon Ads
+    - Google TV
+    - YouTube
+    - Samsung Ads
+    - LG Ad Solutions
+    - VIZIO
+    - Walmart Connect
+    - Netflix Ads
+    - Disney Advertising
+    - The Trade Desk
+    - Magnite
+    - FreeWheel
+    - Nexxen
+    - Telly
+    - VIDAA
+    - Hisense
+    - TCL
+    - Xumo
+    - Comcast Advertising

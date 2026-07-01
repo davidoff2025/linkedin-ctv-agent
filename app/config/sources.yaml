@@ -1,0 +1,300 @@
+sources:
+  - name: StreamTV Insider
+    category: CTV_STREAMING_FAST
+    homepage_url: https://www.streamtvinsider.com/
+    rss_url: https://www.streamtvinsider.com/rss/xml
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, FAST_AVOD, ADTECH_MONETIZATION]
+    priority: 1
+    notes: CTV and streaming industry coverage.
+  - name: Fierce Video
+    category: CTV_STREAMING_FAST
+    homepage_url: https://www.fierce-network.com/video
+    rss_url: https://www.fierce-network.com/rss/xml
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, FAST_AVOD]
+    priority: 1
+    notes: Video industry reporting.
+  - name: Next TV
+    category: CTV_STREAMING_FAST
+    homepage_url: https://www.nexttv.com/
+    rss_url: https://www.nexttv.com/feeds/all
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, FAST_AVOD]
+    priority: 1
+    notes: TV and streaming business coverage.
+  - name: Broadcasting+Cable
+    category: CTV_STREAMING_FAST
+    homepage_url: https://www.nexttv.com/broadcasting-cable
+    rss_url:
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, FAST_AVOD]
+    priority: 2
+    notes: TV industry coverage; use Google News fallback.
+  - name: The Streamable
+    category: CTV_STREAMING_FAST
+    homepage_url: https://thestreamable.com/
+    rss_url: https://thestreamable.com/news/rss
+    source_quality_score: 7
+    topic_tags: [CTV_PLATFORM, FAST_AVOD]
+    priority: 2
+    notes: Streaming news with consumer and business mix.
+  - name: TVREV
+    category: CTV_STREAMING_FAST
+    homepage_url: https://www.tvrev.com/
+    rss_url: https://www.tvrev.com/rss
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, FAST_AVOD, ADTECH_MONETIZATION]
+    priority: 1
+    notes: Strong CTV analysis when available.
+  - name: Digital TV Europe
+    category: CTV_STREAMING_FAST
+    homepage_url: https://www.digitaltveurope.com/
+    rss_url: https://www.digitaltveurope.com/feed/
+    source_quality_score: 7
+    topic_tags: [CTV_PLATFORM, FAST_AVOD]
+    priority: 2
+    notes: International digital TV and streaming.
+  - name: Advanced Television
+    category: CTV_STREAMING_FAST
+    homepage_url: https://advanced-television.com/
+    rss_url: https://advanced-television.com/feed/
+    source_quality_score: 7
+    topic_tags: [CTV_PLATFORM, FAST_AVOD]
+    priority: 2
+    notes: TV industry news.
+  - name: Rapid TV News
+    category: CTV_STREAMING_FAST
+    homepage_url: https://www.rapidtvnews.com/
+    rss_url: https://www.rapidtvnews.com/index.php/rss.html
+    source_quality_score: 7
+    topic_tags: [CTV_PLATFORM, FAST_AVOD]
+    priority: 2
+    notes: TV/video news.
+
+  - name: AdExchanger
+    category: ADTECH_PROGRAMMATIC
+    homepage_url: https://www.adexchanger.com/
+    rss_url: https://www.adexchanger.com/feed/
+    source_quality_score: 9
+    topic_tags: [ADTECH_MONETIZATION, CTV_PLATFORM]
+    priority: 1
+    notes: High-quality AdTech reporting.
+  - name: Digiday
+    category: ADTECH_PROGRAMMATIC
+    homepage_url: https://digiday.com/
+    rss_url: https://digiday.com/feed/
+    source_quality_score: 8
+    topic_tags: [ADTECH_MONETIZATION, RETAIL_MEDIA]
+    priority: 2
+    notes: Advertising and media business coverage.
+  - name: Adweek
+    category: ADTECH_PROGRAMMATIC
+    homepage_url: https://www.adweek.com/
+    rss_url: https://www.adweek.com/feed/
+    source_quality_score: 8
+    topic_tags: [ADTECH_MONETIZATION, RETAIL_MEDIA]
+    priority: 2
+    notes: Advertising industry coverage.
+  - name: The Drum
+    category: ADTECH_PROGRAMMATIC
+    homepage_url: https://www.thedrum.com/
+    rss_url: https://www.thedrum.com/rss
+    source_quality_score: 7
+    topic_tags: [ADTECH_MONETIZATION]
+    priority: 3
+    notes: Marketing and advertising coverage.
+  - name: ExchangeWire
+    category: ADTECH_PROGRAMMATIC
+    homepage_url: https://www.exchangewire.com/
+    rss_url: https://www.exchangewire.com/feed/
+    source_quality_score: 8
+    topic_tags: [ADTECH_MONETIZATION]
+    priority: 2
+    notes: Programmatic and digital advertising.
+  - name: MediaPost
+    category: ADTECH_PROGRAMMATIC
+    homepage_url: https://www.mediapost.com/
+    rss_url: https://www.mediapost.com/publications/advanced-tv-insider/rss/
+    source_quality_score: 7
+    topic_tags: [ADTECH_MONETIZATION, CTV_PLATFORM]
+    priority: 2
+    notes: Advanced TV and media buying coverage.
+  - name: Marketing Brew
+    category: ADTECH_PROGRAMMATIC
+    homepage_url: https://www.marketingbrew.com/
+    rss_url: https://www.marketingbrew.com/feed
+    source_quality_score: 7
+    topic_tags: [ADTECH_MONETIZATION, RETAIL_MEDIA]
+    priority: 3
+    notes: Marketing industry coverage.
+
+  - name: Roku
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.roku.com/blog
+    rss_url: https://www.roku.com/blog/feed
+    source_quality_score: 9
+    topic_tags: [CTV_PLATFORM, FAST_AVOD, COMPANIES]
+    priority: 1
+    notes: Official company newsroom.
+  - name: Amazon Ads
+    category: COMPANY_NEWSROOM
+    homepage_url: https://advertising.amazon.com/library/news
+    rss_url:
+    source_quality_score: 9
+    topic_tags: [ADTECH_MONETIZATION, RETAIL_MEDIA, COMPANIES]
+    priority: 1
+    notes: Official Amazon Ads news; use Google News fallback.
+  - name: Google TV
+    category: COMPANY_NEWSROOM
+    homepage_url: https://blog.google/products/google-tv/
+    rss_url:
+    source_quality_score: 9
+    topic_tags: [CTV_PLATFORM, COMPANIES]
+    priority: 1
+    notes: Official Google product blog.
+  - name: Samsung Ads
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.samsung.com/us/business/samsungads/resources/
+    rss_url:
+    source_quality_score: 9
+    topic_tags: [CTV_PLATFORM, ADTECH_MONETIZATION, COMPANIES]
+    priority: 1
+    notes: Official Samsung Ads resources.
+  - name: LG Ad Solutions
+    category: COMPANY_NEWSROOM
+    homepage_url: https://lgads.tv/insights/
+    rss_url:
+    source_quality_score: 9
+    topic_tags: [CTV_PLATFORM, ADTECH_MONETIZATION, COMPANIES]
+    priority: 1
+    notes: Official LG Ad Solutions insights.
+  - name: VIZIO
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.vizio.com/en/newsroom
+    rss_url: https://www.vizio.com/en/newsroom/rss.xml
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, COMPANIES]
+    priority: 1
+    notes: Official VIZIO newsroom.
+  - name: The Trade Desk
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.thetradedesk.com/us/news
+    rss_url: https://www.thetradedesk.com/us/news/rss
+    source_quality_score: 9
+    topic_tags: [ADTECH_MONETIZATION, COMPANIES]
+    priority: 1
+    notes: Official company newsroom.
+  - name: Magnite
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.magnite.com/news/
+    rss_url: https://www.magnite.com/feed/
+    source_quality_score: 8
+    topic_tags: [ADTECH_MONETIZATION, COMPANIES]
+    priority: 1
+    notes: Official company news.
+  - name: PubMatic
+    category: COMPANY_NEWSROOM
+    homepage_url: https://pubmatic.com/news/
+    rss_url: https://pubmatic.com/feed/
+    source_quality_score: 8
+    topic_tags: [ADTECH_MONETIZATION, COMPANIES]
+    priority: 2
+    notes: Official company news.
+  - name: FreeWheel
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.freewheel.com/insights
+    rss_url:
+    source_quality_score: 8
+    topic_tags: [ADTECH_MONETIZATION, CTV_PLATFORM, COMPANIES]
+    priority: 2
+    notes: Official insights; use Google News fallback.
+  - name: Nexxen
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.nexxen.com/news/
+    rss_url: https://www.nexxen.com/feed/
+    source_quality_score: 8
+    topic_tags: [ADTECH_MONETIZATION, COMPANIES]
+    priority: 2
+    notes: Official company news.
+  - name: Walmart Connect
+    category: RETAIL_MEDIA
+    homepage_url: https://www.walmartconnect.com/content/walmart-connect-news
+    rss_url:
+    source_quality_score: 9
+    topic_tags: [RETAIL_MEDIA, ADTECH_MONETIZATION, COMPANIES]
+    priority: 1
+    notes: Official retail media news.
+  - name: Netflix Ads
+    category: COMPANY_NEWSROOM
+    homepage_url: https://about.netflix.com/en/news
+    rss_url:
+    source_quality_score: 9
+    topic_tags: [FAST_AVOD, ADTECH_MONETIZATION, COMPANIES]
+    priority: 2
+    notes: Official newsroom; use search fallback.
+  - name: Disney Advertising
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.disneyadvertising.com/
+    rss_url:
+    source_quality_score: 9
+    topic_tags: [FAST_AVOD, ADTECH_MONETIZATION, COMPANIES]
+    priority: 2
+    notes: Official advertising site.
+  - name: Comcast Advertising
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.comcastadvertising.com/news/
+    rss_url:
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, ADTECH_MONETIZATION, COMPANIES]
+    priority: 2
+    notes: Official company news.
+  - name: Xumo
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.xumo.com/news
+    rss_url:
+    source_quality_score: 8
+    topic_tags: [FAST_AVOD, CTV_PLATFORM, COMPANIES]
+    priority: 2
+    notes: Official Xumo news.
+  - name: TiVo
+    category: COMPANY_NEWSROOM
+    homepage_url: https://business.tivo.com/newsroom/
+    rss_url:
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, ADTECH_MONETIZATION, COMPANIES]
+    priority: 3
+    notes: Official news.
+  - name: Gracenote
+    category: COMPANY_NEWSROOM
+    homepage_url: https://www.gracenote.com/newsroom/
+    rss_url:
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, ADTECH_MONETIZATION, COMPANIES]
+    priority: 3
+    notes: Official news.
+
+  - name: Reuters
+    category: GENERAL_BUSINESS_TECH
+    homepage_url: https://www.reuters.com/
+    rss_url:
+    source_quality_score: 9
+    topic_tags: [CTV_PLATFORM, ADTECH_MONETIZATION, COMPANIES]
+    priority: 3
+    notes: High-quality general business source; use fallback search.
+  - name: CNBC
+    category: GENERAL_BUSINESS_TECH
+    homepage_url: https://www.cnbc.com/
+    rss_url:
+    source_quality_score: 8
+    topic_tags: [CTV_PLATFORM, ADTECH_MONETIZATION, COMPANIES]
+    priority: 4
+    notes: General business source.
+  - name: Variety
+    category: GENERAL_BUSINESS_TECH
+    homepage_url: https://variety.com/
+    rss_url: https://variety.com/feed/
+    source_quality_score: 7
+    topic_tags: [CTV_PLATFORM, FAST_AVOD]
+    priority: 4
+    notes: Entertainment business source.
